@@ -11,7 +11,7 @@ This is the place to download the app. The source code isn't here.
 
 | Your computer | File |
 |---|---|
-| Mac with an Apple chip (M1 or later), macOS 11 or later | [Simply-Notes-Mac.dmg](https://github.com/kennizen/simplynotes-releases/releases/latest/download/Simply-Notes-Mac.dmg) |
+| Mac with macOS 11 or later, with an Apple or an Intel chip | [Simply-Notes-Mac.dmg](https://github.com/kennizen/simplynotes-releases/releases/latest/download/Simply-Notes-Mac.dmg) |
 | Windows 11 | [Simply-Notes-Windows.exe](https://github.com/kennizen/simplynotes-releases/releases/latest/download/Simply-Notes-Windows.exe) |
 
 Older versions are under [Releases](https://github.com/kennizen/simplynotes-releases/releases).
@@ -31,8 +31,8 @@ show how to open it anyway. Only continue if you downloaded the file from this p
 
 - **There is no "Open Anyway" button.** It only shows for about an hour after you tried to open the app. Do step 2 again.
 - **On macOS 14 or older** there is a shorter way: right-click the app, choose **Open**, and confirm.
-- **The Mac says that the app isn't supported.** Then it probably has an Intel chip, and there is no version for that yet. You
-  can see which chip it has under **About This Mac** in the Apple menu.
+- **The Mac says that the app isn't supported.** Then its macOS is older than version 11. You can see the version under **About
+  This Mac** in the Apple menu.
 - **Don't run it from the window of the downloaded file.** Drag it to Applications first, or "Open at login" won't work.
 - **A Mac from work or school** may not allow this at all. Only the people who manage it can change that.
 
